@@ -1,0 +1,5 @@
+program:
+  - { op: LDC, b: 809 }
+  - { op: RDM }
+  - { op: WRM, b: 1007 }
+  - { op: ABS }

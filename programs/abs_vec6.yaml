@@ -1,0 +1,25 @@
+program:
+  - { op: LDC, b: 2000 }
+  - { op: RDM }
+  - { op: ABS }
+  - { op: WRM, b: 2100 }
+  - { op: LDC, b: 2001 }
+  - { op: RDM }
+  - { op: ABS }
+  - { op: WRM, b: 2101 }
+  - { op: LDC, b: 2002 }
+  - { op: RDM }
+  - { op: ABS }
+  - { op: WRM, b: 2102 }
+  - { op: LDC, b: 2003 }
+  - { op: RDM }
+  - { op: ABS }
+  - { op: WRM, b: 2103 }
+  - { op: LDC, b: 2004 }
+  - { op: RDM }
+  - { op: ABS }
+  - { op: WRM, b: 2104 }
+  - { op: LDC, b: 2005 }
+  - { op: RDM }
+  - { op: ABS }
+  - { op: WRM, b: 2105 }
